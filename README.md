@@ -1,64 +1,178 @@
-# Hi, I’m Umera Shaikh 👋
+# Hi there, I'm Umera Shaikh! 👋
 
-I’m interested in **threat hunting, digital forensics and incident response**. I use KQL to investigate suspicious activity and Python to build tools for analysing evidence.
+<div align="center">
 
-[Portfolio](https://portfolio.umeraintern.workers.dev/) · [Projects](https://portfolio.umeraintern.workers.dev/projects) · [Experience](https://portfolio.umeraintern.workers.dev/experience) · [Skills](https://portfolio.umeraintern.workers.dev/skills) · [Contact](https://portfolio.umeraintern.workers.dev/contact)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=Cybersecurity+Enthusiast;Penetration+Testing+Intern;CTF+Player+%40+CodeBloodedSibs;CSE+Data+Science+Student;Open+Source+Contributor)](https://git.io/typing-svg)
 
-## 🚀 About me
+</div>
 
-I’m pursuing a B.E. in Computer Science Engineering (Data Science) with Honours in Cybersecurity at Vidyavardhini’s College of Engineering & Technology in Mumbai. I expect to graduate in **2027**.
+## 🚀 About Me
 
-- On [KC7 Cyber](https://kc7cyber.com/profile/Exception), I’ve completed **30+ SOC investigations** across email, sign-in, proxy, endpoint and network logs.
-- On [TryHackMe](https://tryhackme.com/p/exception26), I’ve completed **170+ labs** and rank in the **top 3%**.
-- I’ve competed in **30+ CTFs** with [CodeBloodedSibs](https://ctftime.org/team/393834).
+- 🎓 CSE Data Science student at Vidyavardhini's College of Engineering and Technology, Mumbai
+- 🛡 Cybersecurity & Penetration Testing Intern at Hacktify Cyber Security
+- 🏆 Active CTF Player with Team [CodeBloodedSibs](https://ctftime.org/team/393834)
+- 🔍 Currently pursuing Honours in Cybersecurity at Mumbai University
+- 📚 Learning Data Structures & Algorithms and CS50's Introduction to Cybersecurity
+- 👥 Deputy PR Head at Computer Society of India (CSI) & Deputy Media Head at Literati Club
 
-## 🔥 Featured projects
+---
 
-### ChronoSync
+## 🛠 Tech Stack
 
-My major project brings Windows events, packet captures and network logs into one UTC timeline. It helps an examiner trace related processes, check the evidence behind a finding and spot gaps in the sequence.
+<div align="center">
 
-`Python` `FastAPI` `React` `SQLite` `DFIR`
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### PySecure
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 
-A Python library that checks Flask and Django applications by analysing source code and testing the running app. Its HTML and JSON reports explain the risks and suggest fixes.
+### Cybersecurity
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 
-`Python` `SAST` `DAST` `OWASP Top 10`
+</div>
 
-[Read about both projects](https://portfolio.umeraintern.workers.dev/projects)
+---
 
-## 🛠 Tech stack
+## 🔥 Featured Projects
 
-- **Investigation** · Threat intelligence, OSINT, dark web intelligence and vulnerability assessment
-- **Detection** · KQL, Splunk, SIEM log analysis, detection engineering, IOC analysis and attack-chain correlation
-- **Security tools** · Kali Linux, Wireshark, Burp Suite, Nmap, Microsoft Defender XDR and VirusTotal
-- **Frameworks** · MITRE ATT&CK, OWASP Top 10, Cyber Kill Chain and DFIR methodology
-- **Programming** · Python, Bash, C and JavaScript
-- **Cloud** · Google Cloud Platform
+<div align="center">
 
-## 🏆 Experience & leadership
+<a href="#">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Umeraa&repo=airline-refund-checker&theme=radical" />
+</a>
 
-**Cyber Secured India** · Cybersecurity Intern · September – November 2026
+<a href="#">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Umeraa&repo=library-management-system&theme=radical" />
+</a>
 
-I worked through digital forensics cases and studied OSINT, web, cloud and mobile application security.
+</div>
 
-**Hacktify Cyber Security** · Cyber Security & Penetration Testing Intern · 2025
+### 🎯 Current Projects
+- Airline Refund Confidence Checker - Chrome extension with ML-powered refund prediction
+- Library Management System - Full-stack web application with authentication & role-based access
 
-I tested web applications and documented how to reproduce each finding, how serious it was and how to fix it.
+---
 
-**[Campus leadership](https://portfolio.umeraintern.workers.dev/education)** · 2026 – Present
+## 🏆 Achievements & Experience
 
-I’m PR Head at E-Cell, Joint Secretary at the Computer Society of India (CSI) and Media Head at the Literati Club. I help organise workshops and technical events for a community of 200+ students.
+<div align="center">
 
-## 📊 GitHub activity
+### 🛡 Cybersecurity Journey
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Umeraa&amp;theme=radical&amp;hide_border=true" alt="Umeraa’s GitHub contribution streak" width="495">
-</p>
+🎯 6+ CTF Competitions Participated
+🏅 Certified Penetration Tester (Hacktify - Certificate ID: txctajgh66)
+🔍 OSINT Course Graduate (CyberSecuredIndia)
+💼 Cybersecurity Simulations: Mastercard, TCS, Commonwealth Bank, Deloitte
 
-![Umeraa’s contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Umeraa&theme=react-dark&hide_border=true)
 
-## 🤝 Let’s connect
+</div>
 
-[LinkedIn](https://www.linkedin.com/in/umera-codes/) · [Email](mailto:umeraintern@gmail.com) · [Credly](https://www.credly.com/users/umera_shaikh) · [CTFtime](https://ctftime.org/team/393834) · [HackerRank](https://hackerrank.com/umeraintern)
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  
+  ![Umera's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Umeraa&show_icons=true&theme=radical&hide_border=true&count_private=true)
+  
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Umeraa&layout=compact&theme=radical&hide_border=true)
+  
+</div>
+
+<div align="center">
+  
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Umeraa&theme=radical&hide_border=true)
+  
+</div>
+
+---
+
+## 🎮 CTF & Competitive Programming
+
+<div align="center">
+
+[![CTFTime](https://img.shields.io/badge/CTFTime-CodeBloodedSibs-orange?style=for-the-badge&logo=ctftime)](https://ctftime.org/team/393834)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/umeraintern)
+
+</div>
+
+
+🏁 Recent CTF Participations:
+   ├── Web Security Challenges
+   ├── Cryptography Puzzles  
+   ├── Reverse Engineering
+   └── Digital Forensics
+
+
+---
+
+## 🌟 Activity Graph
+
+<div align="center">
+  
+  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Umeraa&theme=react-dark&hide_border=true)
+  
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/umera-codes)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Umeraa)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umeraintern@gmail.com)
+[![CTFTime](https://img.shields.io/badge/CTFTime-FF6B35?style=for-the-badge&logo=ctftime&logoColor=white)](https://ctftime.org/team/393834)
+
+</div>
+
+---
+
+<div align="center">
+  
+  ![Profile Views](https://komarev.com/ghpvc/?username=Umeraa&style=for-the-badge&color=blueviolet)
+  
+  ### 💭 "Security is not a product, but a process" 🔐
+  
+</div>
+
+---
+
+<div align="center">
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PranavObliterates&theme=dark)
+</div>
+
+## 📈 Contribution Timeline
+
+<div align="center">
+  
+  
+  2024  🎯 Started cybersecurity journey
+    │   🏆 Joined CodeBloodedSibs CTF team  
+    │   🛡 Completed penetration testing internship
+    │   📚 Pursuing honours in cybersecurity
+    │   
+  2025  🚀 Advanced project development
+    │   👥 Leadership roles in college clubs
+    │   🔍 Advanced OSINT training
+    │   ⚡ Open source contributions
+    │
+  Future 🌟 Aiming for cybersecurity excellence!
+  
+  
+</div>
